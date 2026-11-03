@@ -1,8 +1,10 @@
 from typing import Optional, Literal
 
 def parse_input(file_path):
+    grid = []
     with open(file_path, "r") as f:
-        grid = f.readlines()
+        for line in f:
+            grid.append(list(line.strip()))
     
     return grid
 

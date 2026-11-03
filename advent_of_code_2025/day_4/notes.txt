@@ -1,0 +1,8 @@
+Marking the ones to be removed and removing the ready ones?
+
+- First time we go through everything and get the about to be removed.
+- When we remove we check if neighbours of the removed have changed state to about to be removed.
+- We put the about to be removed in a list of their own.
+- Next rounds check the ones about to remove and remove them and then check neighbours for change of state.
+
+* We won't loop through everyone after the first round - just the ones marked for removal.
